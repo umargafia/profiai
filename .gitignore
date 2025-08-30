@@ -1,0 +1,5 @@
+.env
+.npmrc
+/output
+/uploads
+/node_modules
